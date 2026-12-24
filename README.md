@@ -18,8 +18,8 @@ A Java console program that simulates buying clothes from an online shop, from c
 Prerequisites: JDK 8 or later.
 
 ```bash
-git clone https://github.com/rifkihariyanto25/Online-Shop.git
-cd Online-Shop
+git clone https://github.com/rifkihariyanto25/java-online-shop.git
+cd java-online-shop
 javac -d bin src/onlineshop.java
 java -cp bin onlineshop
 ```
