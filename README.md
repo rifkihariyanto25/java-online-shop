@@ -1,21 +1,21 @@
-# Simulasi Toko Daring
+# Online Shop Simulation
 
-Program konsol Java yang menyimulasikan pembelian pakaian di toko daring, mulai dari pemilihan barang sampai pencetakan struk.
+A Java console program that simulates buying clothes from an online shop, from choosing items to printing a receipt.
 
-## Fitur
+## Features
 
-- Enam pilihan barang: kemeja, kaos, sweater, celana, sandal, dan sepatu
-- Diskon 5% untuk total belanja di atas Rp300.000
-- Pembayaran melalui COD, transfer ATM, atau Indomaret
-- Pencetakan struk belanja
+- Six items: shirt, T-shirt, sweater, trousers, sandals, and shoes
+- 5% discount for purchases above Rp300,000
+- Payment by cash on delivery, ATM transfer, or Indomaret
+- Receipt printing
 
-## Teknologi
+## Tech Stack
 
 - Java
 
-## Cara Menjalankan
+## Getting Started
 
-Prasyarat: JDK 8 atau versi yang lebih baru.
+Prerequisites: JDK 8 or later.
 
 ```bash
 git clone https://github.com/rifkihariyanto25/Online-Shop.git
