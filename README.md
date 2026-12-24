@@ -1,18 +1,25 @@
-## Getting Started
+# Simulasi Toko Daring
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Program konsol Java yang menyimulasikan pembelian pakaian di toko daring, mulai dari pemilihan barang sampai pencetakan struk.
 
-## Folder Structure
+## Fitur
 
-The workspace contains two folders by default, where:
+- Enam pilihan barang: kemeja, kaos, sweater, celana, sandal, dan sepatu
+- Diskon 5% untuk total belanja di atas Rp300.000
+- Pembayaran melalui COD, transfer ATM, atau Indomaret
+- Pencetakan struk belanja
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Teknologi
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- Java
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Cara Menjalankan
 
-## Dependency Management
+Prasyarat: JDK 8 atau versi yang lebih baru.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+```bash
+git clone https://github.com/rifkihariyanto25/Online-Shop.git
+cd Online-Shop
+javac -d bin src/onlineshop.java
+java -cp bin onlineshop
+```
